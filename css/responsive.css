@@ -1,0 +1,2010 @@
+@media (max-width: 1300px) {}
+
+@media (max-width: 1120px) {}
+
+@media (max-width: 992px) {
+  .hero_area {
+    min-height: auto;
+  }
+
+  .hero_area { 
+    background: linear-gradient(to bottom, #200024, #ec73d200); /* Gradiente de azul claro a azul oscuro */
+    /* Opcional: añade otros estilos a tu header */
+  }  
+
+  .hero_area .hero_bg_box {
+    display: none;
+  }
+
+  .slider_section {
+    padding: 45px 0 75px 0;
+  }
+
+  .custom_nav-container .navbar-nav {
+    padding-top: 15px;
+    align-items: center;
+  }
+
+
+  .custom_nav-container .navbar-nav .nav-item .nav-link {
+    padding: 5px 25px;
+    margin: 5px 0;
+  }
+
+
+}
+
+@media (max-width: 768px) {
+  .about_section .img-box {
+    margin-bottom: 45px;
+  }
+
+}
+
+@media (max-width: 576px) {
+  .header_section .header_top .contact_nav a span {
+    display: none;
+  }
+
+
+  .client_section .client_container {
+    width: 100%;
+  }
+
+  .client_section .box {
+    margin: 0;
+  }
+
+  .owl-nav {
+    display: flex;
+    justify-content: center;
+    margin-top: 45px;
+  }
+
+  .client_section .owl-carousel .owl-nav .owl-prev,
+  .client_section .owl-carousel .owl-nav .owl-next {
+    position: unset;
+
+  }
+}
+
+@media (min-width: 360px) and (max-width: 375px) {
+  body {
+    overflow-x: hidden; /* Evita el desplazamiento horizontal no deseado */
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  
+  .service_section_sub {
+    height: 180rem;
+    max-width: 375px;
+    padding: 0 ;
+  }
+
+  .service_section_sub .service_container {
+    max-width: 100%;
+  }
+
+  .service_section_sub .heading_container {
+    max-width: 100%;
+  }
+
+  .service_section_sub .card-container {
+    max-width: 100%;
+  }
+
+  .team_section .profile-img {
+    display: none;
+  }
+ 
+  .about_section {
+    display: flex;
+    flex-direction: column;
+    height: 53rem;
+    background: linear-gradient(to bottom, #46043d, #ec73d200); /* Gradiente de azul claro a azul oscuro */
+    margin-top: -2px;
+  }
+
+  .about_section h2 {
+    margin-top: 0px;
+  }
+
+  .about_section .Ivanish {
+    display: none;
+  }
+
+  .about_section .img-box img {
+    max-width: 100%;
+    margin-bottom: 10px;
+    margin-top: 60px;
+    -webkit-animation: upDown 0s infinite;
+            animation: upDown 0s infinite;
+  }
+
+  .about_section .col-md-6 {
+    max-width: 100% !important; /* Sobreescribe el límite de Bootstrap */
+  }
+
+  .team_section .profile-img {
+    display: none;
+  }
+ 
+  .about_section_sub {
+    display: flex;
+    flex-direction: column;
+    height: 195rem;
+    margin-top: -2px;
+    max-width: 100%;
+    padding: 0 15px;
+  }
+
+  .about_section_sub .container {
+    max-width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about_section_sub h2 {
+    margin-top: 100px;
+    max-width: 100%;
+  }
+
+  .about_section_sub .Ivanish {
+    display: none;
+  }
+
+  .about_section_sub .img-box img {
+    max-width: 100%;
+    margin-bottom: 50px;
+    margin-top: 60px;
+    -webkit-animation: upDown 0s infinite;
+            animation: upDown 0s infinite;
+  }
+
+  .about_section_sub .col-md-6 {
+    max-width: 100% !important; /* Sobreescribe el límite de Bootstrap */
+  }
+
+  .team_sub {
+    display: flex;
+    flex-direction: column;
+    height: 45rem;
+    background: linear-gradient(to top, #46043d00, #d600a800); 
+    padding: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  .team_sub .container {
+    max-width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team_sub .Ivanish {
+    display: none;
+  }
+
+  .team_sub .row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    width: 100%;
+    margin-bottom: 0;
+  }
+
+  .col-md-6 {
+    max-width: 100% !important; /* Sobreescribe el límite de Bootstrap */
+  }
+
+  .team_sub h2 {
+    margin-top: 100px;
+  }
+
+  .team_sub .profile-img {
+    display: none;
+  }
+
+  .about_section_sub .misions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 0px;
+  }
+
+  .about_section_sub .card-container {
+    max-width: 100%;
+    padding: 20px;
+  }
+
+  .info_section {
+    max-width: 100%;
+    padding: 0 15px;
+    margin-top: 0;
+  }
+
+  .info_section .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+  .info_col {
+    flex: 0 0 50% !important; /* Hace que cada div ocupe el 50% */
+    max-width: 50% !important;
+    text-align: center; /* Centra el texto */
+    padding: 10px; /* Espaciado entre columnas */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra los elementos en la columna */
+    text-align: center; /* Asegura que el texto también esté centrado */
+}
+
+  .contact_link_box {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra los links */
+    gap: 3px; /* Agrega espacio entre los links */
+  }
+
+  .why_section_sub {
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 0 15px;
+    max-width: 100%;
+    min-height: auto;
+    height: auto;
+    margin-bottom: 100px;
+  }
+  
+  .why_section_sub h2 {
+    font-size: 28px; /* Reduce tamaño para mejor distribución */
+    max-width: 85%;
+    margin-top: 70px;
+  }
+  
+  .why_section_sub .why_container {
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 15px;
+    gap: 15px;
+    padding-top: 10px;
+  }
+  
+  .why_section_sub .why_container h2 {
+    font-size: 48px;
+    text-align: center;
+    padding-right: 20px;
+    margin-bottom: 0px;
+  }
+  
+  .why_section_sub .why_container p {
+    font-size: 18px;
+    padding: 0 20px;
+  }
+
+  .why_section_sub .parent_over {
+    height: auto;
+    margin-top: -200px;
+  }
+  
+  .why_section_sub .parent_over .parent_sub{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+  
+  .why_section_sub .parent_over .parent_sub .whycard-custom {
+    max-width: 100%;
+  
+    }
+  
+  .why_section_sub .parent_over .parent_sub .whycard-custom_custom {
+    max-width: 100%;
+    height: 475px;
+    }
+  
+  .why_section_sub .parent_over .parent_sub .div4 {
+    max-width: 100%;
+    height: 675px;
+    }
+
+  .info_section .container.text-center {
+    margin-bottom: 20px;
+  }
+}
+
+
+
+@media screen and (max-width: 420px) {
+  
+  body {
+    overflow-x: hidden; /* Evita el desplazamiento horizontal no deseado */
+    max-width: 420px;
+    box-sizing: border-box;
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  .hero_area {
+    width: 420px;
+  }
+
+  .slider_section .detail-box h1 {
+    font-size: 2rem;
+  }
+
+  .track_section form {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .track_section form input {
+    width: 100%;
+  }
+
+  .track_section form button {
+    padding: 10px 60px;
+    margin-top: 10px;
+  }
+
+  .wave-separator {
+    width: 420px;
+  }
+}
+
+@media (max-width: 420px) {
+  .service_section .box {
+    flex-direction: column;
+  }
+  .service_section {
+    height: 80rem;
+    max-width: 420px;
+    overflow: hidden;
+  }
+
+  .service_section .box .img-box {
+    justify-content: flex-start;
+    margin-bottom: 15px;
+  }
+
+  .wave-separator {
+    display: none;
+  }
+
+  .service_section_sub {
+    height: 180rem;
+  }
+
+}
+
+@media (max-width: 420px) {
+  .about_section {
+    display: flex;
+    flex-direction: column;
+    height: 53rem;
+    background: linear-gradient(to bottom, #46043d, #ec73d200); /* Gradiente de azul claro a azul oscuro */
+    margin-top: -2px;
+  }
+
+  .about_section h2 {
+    margin-top: 0px;
+  }
+
+  .about_section .Ivanish {
+    display: none;
+  }
+
+  .about_section .img-box img {
+    max-width: 100%;
+    margin-bottom: 10px;
+    margin-top: 60px;
+    -webkit-animation: upDown 0s infinite;
+            animation: upDown 0s infinite;
+  }
+
+  .wave-container {
+    display: none;
+  }
+  .wave-top {
+    display: none;
+  }
+
+  .team_section {
+    display: flex;
+    flex-direction: column;
+    height: 45rem;
+    background: linear-gradient(to top, #46043d, #ec73d200); 
+    padding: 0;
+    margin-top: 200px;
+    margin-bottom: 0;
+  }
+
+  .team_section .container {
+    max-width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team_section .Ivanish {
+    display: none;
+  }
+
+  .team_section .row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    width: 100%;
+    margin-bottom: 0;
+  }
+
+  .col-md-6 {
+    max-width: 100% !important; /* Sobreescribe el límite de Bootstrap */
+  }
+
+  .team_section h2 {
+    margin-top: 100px;
+  }
+
+  .profile-img {
+    display: none;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 5px solid #e99ec7;
+    object-fit: cover;
+    box-shadow: #e99ec7 0px 0px 80px;
+    margin: 10px auto 0 auto; /* Centrar la imagen */
+  }
+
+  .client_section {
+    background: linear-gradient(to bottom, #46043d, #69085c);
+    padding-top: 50px;
+    margin-top: -2px;
+  }
+
+  .info_section .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+  .info_col {
+    flex: 0 0 50% !important; /* Hace que cada div ocupe el 50% */
+    max-width: 50% !important;
+    text-align: center; /* Centra el texto */
+    padding: 10px; /* Espaciado entre columnas */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra los elementos en la columna */
+    text-align: center; /* Asegura que el texto también esté centrado */
+}
+
+  .contact_link_box {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra los links */
+    gap: 3px; /* Agrega espacio entre los links */
+  }
+
+  .hero_area {
+    max-width: 100%;
+  }
+
+  .about_section_sub {
+    display: flex;
+    flex-direction: column;
+    height: 195rem;
+    margin-top: -2px;
+    max-width: 100%;
+    padding: 0 15px;
+  }
+
+  .about_section_sub .container {
+    max-width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about_section_sub h2 {
+    margin-top: 100px;
+    max-width: 100%;
+  }
+
+  .about_section_sub .Ivanish {
+    display: none;
+  }
+
+  .about_section_sub .img-box img {
+    max-width: 100%;
+    margin-bottom: 50px;
+    margin-top: 60px;
+    -webkit-animation: upDown 0s infinite;
+            animation: upDown 0s infinite;
+  }
+
+  .about_section_sub .col-md-6 {
+    max-width: 100% !important; /* Sobreescribe el límite de Bootstrap */
+  }
+
+  .team_sub {
+    display: flex;
+    flex-direction: column;
+    height: 45rem;
+    background: linear-gradient(to top, #46043d00, #d600a800); 
+    padding: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  .team_sub .container {
+    max-width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team_sub .Ivanish {
+    display: none;
+  }
+
+  .team_sub .row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    width: 100%;
+    margin-bottom: 0;
+  }
+
+  .col-md-6 {
+    max-width: 100% !important; /* Sobreescribe el límite de Bootstrap */
+  }
+
+  .team_sub h2 {
+    margin-top: 100px;
+  }
+
+  .team_sub .profile-img {
+    display: none;
+  }
+
+  .about_section_sub .misions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 0px;
+  }
+
+  .about_section_sub .card-container {
+    padding: 20px;
+  }
+
+  .info_section {
+    max-width: 100%;
+    padding: 0 15px;
+    margin-top: 0;
+  }
+
+  .info_section .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+  .info_col {
+    flex: 0 0 50% !important; /* Hace que cada div ocupe el 50% */
+    max-width: 50% !important;
+    text-align: center; /* Centra el texto */
+    padding: 10px; /* Espaciado entre columnas */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra los elementos en la columna */
+    text-align: center; /* Asegura que el texto también esté centrado */
+}
+
+  .contact_link_box {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra los links */
+    gap: 3px; /* Agrega espacio entre los links */
+  }
+  .info_section .container.text-center {
+    margin-bottom: 20px;
+  }
+
+  .why_section_sub {
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 0 15px;
+    max-width: 100%;
+    min-height: auto;
+    height: auto;
+    margin-bottom: 100px;
+  }
+  
+  .why_section_sub h2 {
+    font-size: 28px; /* Reduce tamaño para mejor distribución */
+    max-width: 85%;
+    margin-top: 70px;
+  }
+  
+  .why_section_sub .why_container {
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 15px;
+    gap: 15px;
+    padding-top: 10px;
+  }
+  
+  .why_section_sub .why_container h2 {
+    font-size: 48px;
+    text-align: center;
+    padding-right: 20px;
+    margin-bottom: 0px;
+  }
+  
+  .why_section_sub .why_container p {
+    font-size: 18px;
+    padding: 0 20px;
+  }
+
+  .why_section_sub .parent_over {
+    height: auto;
+    margin-top: -200px;
+  }
+  
+  .why_section_sub .parent_over .parent_sub{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+  
+  .why_section_sub .parent_over .parent_sub .whycard-custom {
+    max-width: 100%;
+  
+    }
+  
+  .why_section_sub .parent_over .parent_sub .whycard-custom_custom {
+    max-width: 100%;
+    height: 475px;
+    }
+  
+  .why_section_sub .parent_over .parent_sub .div4 {
+    max-width: 100%;
+    height: 675px;
+    }
+}
+
+
+
+@media (min-width: 421px) and (max-width: 499px) {
+  /* Aquí van los estilos específicos para este rango */
+  body {
+    overflow-x: hidden; /* Evita el desplazamiento horizontal no deseado */
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  .hero_area {
+    max-width: 100%;
+  }
+
+  .slider_section .detail-box h1 {
+    font-size: 2rem;
+  }
+
+  .track_section form {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .track_section form input {
+    width: 100%;
+  }
+
+  .track_section form button {
+    padding: 10px 60px;
+    margin-top: 10px;
+  }
+
+  .wave-separator {
+    display: none;
+  }
+
+  .service_section .box {
+    flex-direction: column;
+  }
+  .service_section {
+    height: 80rem;
+    max-width: 100%;
+    overflow: hidden;
+  }
+
+  .service_section .box .img-box {
+    justify-content: flex-start;
+    margin-bottom: 15px;
+  }
+
+  .wave-separator {
+    display: none;
+  }
+
+  .service_section_sub {
+    height: 180rem;
+  }
+
+  .about_section {
+    display: flex;
+    flex-direction: column;
+    height: 53rem;
+    background: linear-gradient(to bottom, #46043d, #ec73d200); /* Gradiente de azul claro a azul oscuro */
+    margin-top: -2px;
+  }
+
+  .about_section h2 {
+    margin-top: 0px;
+  }
+
+  .about_section .Ivanish {
+    display: none;
+  }
+
+  .about_section .img-box img {
+    max-width: 100%;
+    margin-bottom: 10px;
+    margin-top: 60px;
+    -webkit-animation: upDown 0s infinite;
+            animation: upDown 0s infinite;
+  }
+
+  .wave-container {
+    display: none;
+  }
+  .wave-top {
+    display: none;
+  }
+
+  .team_section {
+    display: flex;
+    flex-direction: column;
+    height: 45rem;
+    background: linear-gradient(to top, #46043d, #ec73d200); 
+    padding: 0;
+    margin-top: 200px;
+    margin-bottom: 0;
+  }
+
+  .team_section .container {
+    max-width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team_section .Ivanish {
+    display: none;
+  }
+
+  .team_section .row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    max-width: 100%;
+    margin-bottom: 0;
+  }
+
+  .col-md-6 {
+    max-width: 100% !important; /* Sobreescribe el límite de Bootstrap */
+  }
+
+  .team_section h2 {
+    margin-top: 100px;
+  }
+
+  .profile-img {
+    display: none;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 5px solid #e99ec7;
+    object-fit: cover;
+    box-shadow: #e99ec7 0px 0px 80px;
+    margin: 10px auto 0 auto; /* Centrar la imagen */
+  }
+
+  .client_section {
+    background: linear-gradient(to bottom, #46043d, #69085c);
+    padding-top: 50px;
+    margin-top: -2px;
+  }
+
+  .info_section .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+  .info_col {
+    flex: 0 0 50% !important; /* Hace que cada div ocupe el 50% */
+    max-width: 50% !important;
+    text-align: center; /* Centra el texto */
+    padding: 10px; /* Espaciado entre columnas */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra los elementos en la columna */
+    text-align: center; /* Asegura que el texto también esté centrado */
+}
+
+  .contact_link_box {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra los links */
+    gap: 3px; /* Agrega espacio entre los links */
+    font-size: 15px;
+  }
+
+  .about_section_sub {
+    display: flex;
+    flex-direction: column;
+    height: 195rem;
+    margin-top: -2px;
+    max-width: 100%;
+    padding: 0 15px;
+  }
+
+  .about_section_sub .container {
+    max-width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about_section_sub h2 {
+    margin-top: 100px;
+    max-width: 100%;
+  }
+
+  .about_section_sub .Ivanish {
+    display: none;
+  }
+
+  .about_section_sub .img-box img {
+    max-width: 100%;
+    margin-bottom: 50px;
+    margin-top: 60px;
+    -webkit-animation: upDown 0s infinite;
+            animation: upDown 0s infinite;
+  }
+
+  .about_section_sub .col-md-6 {
+    max-width: 100% !important; /* Sobreescribe el límite de Bootstrap */
+  }
+
+  .team_sub {
+    display: flex;
+    flex-direction: column;
+    height: 45rem;
+    background: linear-gradient(to top, #46043d00, #d600a800); 
+    padding: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  .team_sub .container {
+    max-width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team_sub .Ivanish {
+    display: none;
+  }
+
+  .team_sub .row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    width: 100%;
+    margin-bottom: 0;
+  }
+
+  .col-md-6 {
+    max-width: 100% !important; /* Sobreescribe el límite de Bootstrap */
+  }
+
+  .team_sub h2 {
+    margin-top: 100px;
+  }
+
+  .team_sub .profile-img {
+    display: none;
+  }
+
+  .about_section_sub .misions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 0px;
+  }
+
+  .about_section_sub .card-container {
+    padding: 20px;
+  }
+
+  .info_section {
+    max-width: 100%;
+    padding: 0 15px;
+    margin-top: 0;
+  }
+
+  .info_section .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+  .info_col {
+    flex: 0 0 50% !important; /* Hace que cada div ocupe el 50% */
+    max-width: 50% !important;
+    text-align: center; /* Centra el texto */
+    padding: 10px; /* Espaciado entre columnas */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra los elementos en la columna */
+    text-align: center; /* Asegura que el texto también esté centrado */
+}
+
+  .contact_link_box {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra los links */
+    gap: 3px; /* Agrega espacio entre los links */
+  }
+  .info_section .container.text-center {
+    margin-bottom: 20px;
+  }
+  .why_section_sub {
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 0 15px;
+    max-width: 100%;
+    min-height: auto;
+    height: auto;
+    margin-bottom: 100px;
+  }
+  
+  .why_section_sub h2 {
+    font-size: 28px; /* Reduce tamaño para mejor distribución */
+    max-width: 85%;
+    margin-top: 70px;
+  }
+  
+  .why_section_sub .why_container {
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 15px;
+    gap: 15px;
+    padding-top: 10px;
+  }
+  
+  .why_section_sub .why_container h2 {
+    font-size: 48px;
+    text-align: center;
+    padding-right: 20px;
+    margin-bottom: 0px;
+  }
+  
+  .why_section_sub .why_container p {
+    font-size: 18px;
+    padding: 0 20px;
+  }
+
+  .why_section_sub .parent_over {
+    height: auto;
+    margin-top: -200px;
+  }
+  
+  .why_section_sub .parent_over .parent_sub{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+  
+  .why_section_sub .parent_over .parent_sub .whycard-custom {
+    max-width: 100%;
+  
+    }
+  
+  .why_section_sub .parent_over .parent_sub .whycard-custom_custom {
+    max-width: 100%;
+    height: auto;
+    padding: 30px;
+    max-width: 390px;
+    }
+  
+  .why_section_sub .parent_over .parent_sub .div4 {
+    max-width: 100%;
+    height: 675px;
+    }
+}
+
+@media (min-width: 500px) and (max-width: 767px) {
+  /* Aquí van los estilos específicos para este rango */
+  body {
+    overflow-x: hidden; /* Evita el desplazamiento horizontal no deseado */
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  .hero_area {
+    max-width: 100%;
+  }
+
+  .slider_section .detail-box h1 {
+    font-size: 2rem;
+  }
+
+  .track_section form {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .track_section form input {
+    width: 100%;
+  }
+
+  .track_section form button {
+    padding: 10px 60px;
+    margin-top: 10px;
+  }
+
+  .wave-separator {
+    display: none;
+  }
+
+  .service_section .box {
+    flex-direction: column;
+  }
+  .service_section {
+    height: 80rem;
+    max-width: 100%;
+    overflow: hidden;
+  }
+
+  .service_section .box .img-box {
+    justify-content: flex-start;
+    margin-bottom: 15px;
+  }
+
+  .wave-separator {
+    display: none;
+  }
+
+  .service_section_sub {
+    height: 180rem;
+  }
+
+  .about_section {
+    display: flex;
+    flex-direction: column;
+    height: 53rem;
+    background: linear-gradient(to bottom, #46043d, #ec73d200); /* Gradiente de azul claro a azul oscuro */
+    margin-top: -2px;
+  }
+
+  .about_section h2 {
+    margin-top: 0px;
+  }
+
+  .about_section .Ivanish {
+    display: none;
+  }
+
+  .about_section .img-box img {
+    max-width: 100%;
+    margin-bottom: 10px;
+    margin-top: 60px;
+    -webkit-animation: upDown 0s infinite;
+            animation: upDown 0s infinite;
+  }
+
+  .wave-container {
+    display: none;
+  }
+  .wave-top {
+    display: none;
+  }
+
+  .team_section {
+    display: flex;
+    flex-direction: column;
+    height: 45rem;
+    background: linear-gradient(to top, #46043d, #ec73d200); 
+    padding: 0;
+    margin-top: 200px;
+    margin-bottom: 0;
+  }
+
+  .team_section .container {
+    max-width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team_section .Ivanish {
+    display: none;
+  }
+
+  .team_section .row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    max-width: 100%;
+    margin-bottom: 0;
+  }
+
+  .col-md-6 {
+    max-width: 100% !important; /* Sobreescribe el límite de Bootstrap */
+  }
+
+  .team_section h2 {
+    margin-top: 100px;
+  }
+
+  .profile-img {
+    display: none;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 5px solid #e99ec7;
+    object-fit: cover;
+    box-shadow: #e99ec7 0px 0px 80px;
+    margin: 10px auto 0 auto; /* Centrar la imagen */
+  }
+
+  .client_section {
+    background: linear-gradient(to bottom, #46043d, #69085c);
+    padding-top: 50px;
+    margin-top: -2px;
+  }
+
+  .info_section .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+
+  .info_col {
+    flex: 0 0 50% !important; /* Hace que cada div ocupe el 50% */
+    max-width: 50% !important;
+    text-align: center; /* Centra el texto */
+    padding: 10px; /* Espaciado entre columnas */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra los elementos en la columna */
+    text-align: center; /* Asegura que el texto también esté centrado */
+  }
+
+  .contact_link_box {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra los links */
+    gap: 3px; /* Agrega espacio entre los links */
+    font-size: 19px;
+  }
+
+  .info_section .container.text-center {
+    margin-bottom: 20px;
+  }
+  .why_section_sub {
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 0 15px;
+    max-width: 100%;
+    min-height: auto;
+    height: auto;
+    margin-bottom: 100px;
+  }
+  
+  .why_section_sub h2 {
+    font-size: 28px; /* Reduce tamaño para mejor distribución */
+    max-width: 85%;
+    margin-top: 70px;
+  }
+  
+  .why_section_sub .why_container {
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 15px;
+    gap: 15px;
+    padding-top: 10px;
+  }
+  
+  .why_section_sub .why_container h2 {
+    font-size: 48px;
+    text-align: center;
+    padding-right: 20px;
+    margin-bottom: 0px;
+  }
+  
+  .why_section_sub .why_container p {
+    font-size: 18px;
+    padding: 0 20px;
+  }
+
+  .why_section_sub .parent_over {
+    height: auto;
+    margin-top: -200px;
+  }
+  
+  .why_section_sub .parent_over .parent_sub{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+  
+  .why_section_sub .parent_over .parent_sub .whycard-custom {
+    max-width: 100%;
+  
+    }
+  
+  .why_section_sub .parent_over .parent_sub .whycard-custom_custom {
+    max-width: 100%;
+    height: 475px;
+    padding: 30px;
+    max-width: 390px;
+    }
+  
+  .why_section_sub .parent_over .parent_sub .div4 {
+    max-width: 100%;
+    height: 675px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  /* Aquí van los estilos específicos para este rango */
+  body {
+    overflow-x: hidden; /* Evita el desplazamiento horizontal no deseado */
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  .hero_area {
+    max-width: 100%;
+  }
+
+  .slider_section .detail-box h1 {
+    font-size: 3rem;
+  }
+
+  .slider_section .detail-box p {
+    font-size: 1.2rem;
+  }
+
+  .track_section form {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .track_section form input {
+    width: 100%;
+  }
+
+  .track_section form button {
+    padding: 10px 60px;
+    margin-top: 10px;
+  }
+
+  .wave-separator {
+    display: none;
+  }
+
+  .service_section .box {
+    flex-direction: column;
+  }
+  .service_section {
+    height: 80rem;
+    max-width: 100%;
+    overflow: hidden;
+  }
+
+  .service_section .box .img-box {
+    justify-content: flex-start;
+    margin-bottom: 15px;
+  }
+
+  .wave-separator {
+    display: none;
+  }
+
+  .service_section_sub {
+    height: 180rem;
+  }
+
+  .about_section {
+    display: flex;
+    flex-direction: column;
+    height: 30rem;
+    background: linear-gradient(to bottom, #46043d, #ec73d200); /* Gradiente de azul claro a azul oscuro */
+    margin-top: 0px;
+    padding-top: 0px;
+  }
+
+  .about_section h2 {
+    margin-top: 0px;
+    margin-bottom: 100px;
+  }
+
+  .about_section .Ivanish {
+    display: none;
+  }
+
+  .about_section .img-box img {
+    max-width: 100%;
+    margin-bottom: 80px;
+    margin-top: 0px;
+    -webkit-animation: upDown 0s infinite;
+            animation: upDown 0s infinite;
+  }
+
+  .wave-container {
+    display: none;
+  }
+  .wave-top {
+    display: none;
+  }
+
+  .team_section {
+    display: flex;
+    flex-direction: column;
+    height: 45rem;
+    background: linear-gradient(to top, #46043d, #ec73d200); 
+    padding: 0;
+    margin-top: 200px;
+    margin-bottom: 0;
+  }
+
+  .team_section .container {
+    max-width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team_section .Ivanish {
+    display: none;
+  }
+
+  .team_section .row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    max-width: 100%;
+    margin-bottom: 0;
+  }
+
+  .col-md-6 {
+    max-width: 80% !important; /* Sobreescribe el límite de Bootstrap */
+  }
+
+  .team_section h2 {
+    margin-top: 100px;
+  }
+
+  .profile-img {
+    display: none;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 5px solid #e99ec7;
+    object-fit: cover;
+    box-shadow: #e99ec7 0px 0px 80px;
+    margin: 10px auto 0 auto; /* Centrar la imagen */
+  }
+
+  .client_section {
+    background: linear-gradient(to bottom, #46043d, #69085c);
+    padding-top: 50px;
+    margin-top: -2px;
+  }
+
+  .client_section .review-text {
+    font-size: 20px;
+  }
+
+  .about_section_sub {
+    display: flex;
+    flex-direction: column;
+    height: 165rem;
+    margin-top: -2px;
+    max-width: 100%;
+    padding: 0 15px;
+  }
+
+  .about_section_sub .container {
+    max-width: 100%;
+    padding: 0;
+    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about_section_sub h2 {
+    margin-top: 70px;
+    max-width: 100%;
+  }
+
+  .about_section_sub .Ivanish {
+    display: none;
+  }
+
+  .about_section_sub .img-box img {
+    max-width: 100%;
+    margin-bottom: 100px;
+    margin-top: 0;
+    -webkit-animation: upDown 0s infinite;
+            animation: upDown 0s infinite;
+  }
+
+  .about_section_sub .col-md-6 {
+    margin-top: 100px;
+  }
+
+  .team_sub {
+    display: flex;
+    flex-direction: column;
+    height: 45rem;
+    background: linear-gradient(to top, #46043d00, #d600a800); 
+    padding: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  .team_sub .container {
+    max-width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team_sub .Ivanish {
+    display: none;
+  }
+
+  .team_sub .row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    width: 100%;
+    margin-bottom: 0;
+  }
+
+  .col-md-6 {
+    max-width: 100% !important; /* Sobreescribe el límite de Bootstrap */
+  }
+
+  .team_sub h2 {
+    margin-top: 100px;
+  }
+
+  .team_sub .profile-img {
+    display: none;
+  }
+
+  .about_section_sub .misions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 0px;
+  }
+
+  .about_section_sub .card-container {
+    padding: 20px;
+  }
+  .why_section_sub {
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 0 15px;
+    max-width: 100%;
+    min-height: auto;
+    height: auto;
+    margin-bottom: 100px;
+  }
+  
+  .why_section_sub h2 {
+    font-size: 28px; /* Reduce tamaño para mejor distribución */
+    max-width: 85%;
+    margin-top: 70px;
+  }
+  
+  .why_section_sub .why_container {
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 15px;
+    gap: 15px;
+    padding-top: 10px;
+  }
+  
+  .why_section_sub .why_container h2 {
+    font-size: 48px;
+    text-align: center;
+    padding-right: 20px;
+    margin-bottom: 0px;
+  }
+  
+  .why_section_sub .why_container p {
+    font-size: 18px;
+    padding: 0 20px;
+  }
+
+  .why_section_sub .parent_over {
+    height: auto;
+    margin-top: -200px;
+  }
+  
+  .why_section_sub .parent_over .parent_sub{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+  
+  .why_section_sub .parent_over .parent_sub .whycard-custom {
+    max-width: 100%;
+  
+    }
+  
+  .why_section_sub .parent_over .parent_sub .whycard-custom_custom {
+    max-width: 100%;
+    height: 475px;
+    padding: 30px;
+    max-width: 390px;
+    }
+  
+  .why_section_sub .parent_over .parent_sub .div4 {
+    max-width: 100%;
+    height: 675px;
+    }
+
+}
+
+@media (min-width: 1025px) and (max-width: 1366px) {
+  /* Aquí van los estilos específicos para este rango */
+    body {
+    overflow-x: hidden; /* Evita el desplazamiento horizontal no deseado */
+    background-color: #7a1a6e;
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  .hero_area {
+    max-width: 100%;
+  }
+
+  .slider_section .detail-box h1 {
+    font-size: 3rem;
+  }
+
+  .slider_section .detail-box p {
+    font-size: 1.2rem;
+  }
+
+  .track_section form {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .track_section form input {
+    width: 100%;
+  }
+
+  .track_section form button {
+    padding: 10px 60px;
+    margin-top: 10px;
+  }
+
+  .wave-separator {
+    max-width: 100%;
+    bottom: -30px;
+
+  }
+
+  .service_section .box {
+    flex-direction: column;
+  }
+  .service_section {
+    height: 70rem;
+    max-width: 100%;
+    overflow: hidden;
+  }
+
+  .service_section .box .img-box {
+    justify-content: flex-start;
+    margin-bottom: 15px;
+  }
+
+  .service_section_sub {
+    height: 180rem;
+  }
+
+  .about_section {
+    display: flex;
+    flex-direction: column;
+    height: 46rem;
+    margin-top: -2px;
+  }
+
+  .about_section h2 {
+    margin-top: 0px;
+    margin-bottom: 100px;
+  }
+
+  .about_section .Ivanish {
+    display: none;
+  }
+
+  .about_section .img-box img {
+    max-width: 100%;
+    margin-bottom: 80px;
+    margin-top: 0px;
+    -webkit-animation: upDown 0s infinite;
+            animation: upDown 0s infinite;
+  }
+
+  .wave-container {
+    max-width: 100%;
+    top: -32px;
+  
+  }
+  .wave-top {
+    max-width: 100%;
+  }
+
+  .team_section {
+    display: flex;
+    flex-direction: column;
+    height: 53rem;
+    padding: 0;
+    margin-top:100px;
+    margin-bottom: 0;
+  }
+
+  .team_section .container {
+    max-width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team_section .Ivanish {
+    display: none;
+  }
+
+  .team_section .row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    max-width: 100%;
+    margin-bottom: 0;
+  }
+
+  .col-md-6 {
+    max-width: 80% !important; /* Sobreescribe el límite de Bootstrap */
+  }
+
+  .team_section h2 {
+    margin-top: 50px;
+  }
+
+  .profile-img {
+    display: block;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 5px solid #e99ec7;
+    object-fit: cover;
+    box-shadow: #e99ec7 0px 0px 20px;
+    margin: -120px auto 0 auto; /* Centrar la imagen */
+  }
+
+  .client_section {
+
+    padding-top: 200px;
+    height: 58rem;  
+  }
+
+  
+  .about_section_sub {
+    display: flex;
+    flex-direction: column;
+    height: 155rem;
+    margin-top: -2px;
+    max-width: 100%;
+    padding: 0 15px;
+  }
+
+  .about_section_sub .container {
+    max-width: 100%;
+    padding: 0;
+    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about_section_sub h2 {
+    margin-top: 70px;
+    max-width: 100%;
+  }
+
+  .about_section_sub .Ivanish {
+    display: none;
+  }
+
+  .about_section_sub .img-box img {
+    max-width: 100%;
+    margin-bottom: 100px;
+    margin-top: 0;
+    -webkit-animation: upDown 0s infinite;
+            animation: upDown 0s infinite;
+  }
+
+  .about_section_sub .col-md-6 {
+    margin-top: 100px;
+  }
+
+  .team_sub {
+    display: flex;
+    flex-direction: column;
+    height: 45rem;
+    background: linear-gradient(to top, #46043d00, #d600a800); 
+    padding: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  .team_sub .container {
+    max-width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team_sub .Ivanish {
+    display: none;
+  }
+
+  .team_sub .row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    width: 100%;
+    margin-bottom: 0;
+  }
+
+  .col-md-6 {
+    max-width: 100% !important; /* Sobreescribe el límite de Bootstrap */
+  }
+
+  .team_sub h2 {
+    margin-top: 100px;
+  }
+
+  .team_sub .profile-img {
+    display: none;
+  }
+
+  .about_section_sub .misions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 0px;
+  }
+
+  .about_section_sub .card-container {
+    padding: 20px;
+  }
+
+  .info_section {
+    max-width: 100%;
+    padding: 20px 15px;
+    margin-top: 0;
+  }
+
+  .why_section_sub {
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 0 15px;
+    max-width: 100%;
+    min-height: auto;
+    height: auto;
+    margin-bottom: 100px;
+  }
+  
+  .why_section_sub h2 {
+    font-size: 38px; /* Reduce tamaño para mejor distribución */
+    max-width: 85%;
+    margin-top: 70px;
+  }
+  
+  .why_section_sub .why_container {
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 15px;
+    gap: 55px;
+    padding-top: 10px;
+  }
+  
+  .why_section_sub .why_container h2 {
+    font-size: 56px;
+    text-align: center;
+    padding-right: 20px;
+    margin-bottom: 0px;
+  }
+  
+  .why_section_sub .why_container p {
+    font-size: 24px;
+    padding: 0 20px;
+  }
+
+  .why_section_sub .parent_over {
+    height: auto;
+    margin-top: -200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .why_section_sub .parent_over .parent_sub{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    
+  
+  }
+  
+  .why_section_sub .parent_over .parent_sub .whycard-custom {
+    max-width: 100%;
+  }
+
+  .why_section_sub .parent_over .parent_sub .div2 {
+    grid-column-start: 1;
+    grid-row-start: 2;
+  }
+  
+  .why_section_sub .parent_over .parent_sub .whycard-custom_custom {
+    max-width: 98%;
+    grid-column: span 2 / span 2;
+    grid-column-start: 1;
+    grid-row-start: 3;
+  }
+  
+  .why_section_sub .parent_over .parent_sub .div4 {
+    max-width: 100%;
+    grid-row: span 2 / span 2;
+    grid-column-start: 2;
+    grid-row-start: 1;
+  }
+}
+
+@media (max-width: 380px) {
+}
+
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1170px;
+  }
+}
+
+
+/* AQUI ESTILOS RESPONSIVE DE LA PAGINA ABOUT  */
+/* AQUI ESTILOS RESPONSIVE DE LA PAGINA ABOUT  */
+/* AQUI ESTILOS RESPONSIVE DE LA PAGINA ABOUT  */
+/* AQUI ESTILOS RESPONSIVE DE LA PAGINA ABOUT  */
+/* AQUI ESTILOS RESPONSIVE DE LA PAGINA ABOUT  */
+/* AQUI ESTILOS RESPONSIVE DE LA PAGINA ABOUT  */
+/* AQUI ESTILOS RESPONSIVE DE LA PAGINA ABOUT  */
+/* AQUI ESTILOS RESPONSIVE DE LA PAGINA ABOUT  */
+/* AQUI ESTILOS RESPONSIVE DE LA PAGINA ABOUT  */
+/* AQUI ESTILOS RESPONSIVE DE LA PAGINA ABOUT  */
+/* AQUI ESTILOS RESPONSIVE DE LA PAGINA ABOUT  */
+/* AQUI ESTILOS RESPONSIVE DE LA PAGINA ABOUT  */
+/* AQUI ESTILOS RESPONSIVE DE LA PAGINA ABOUT  */
+/* AQUI ESTILOS RESPONSIVE DE LA PAGINA ABOUT  */
+/* AQUI ESTILOS RESPONSIVE DE LA PAGINA ABOUT  */
+/* AQUI ESTILOS RESPONSIVE DE LA PAGINA ABOUT  */
+
+/*
+@media (min-width: 360px) and (max-width: 375px) 
+@media (min-width: 421px) and (max-width: 499px)
+@media (min-width: 500px) and (max-width: 767px)
+@media (min-width: 768px) and (max-width: 1024px)
+@media (min-width: 1025px) and (max-width: 1366px) 
+*/

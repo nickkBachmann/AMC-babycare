@@ -1,0 +1,1435 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="21.556mm"
+   height="21.983999mm"
+   viewBox="0 0 21.555999 21.984"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="why1.svg"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="16"
+     inkscape:cx="36.3125"
+     inkscape:cy="38.59375"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3874"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3872" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3873" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3873" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3873" />
+      <feMerge
+         result="merge"
+         id="feMerge3874">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3873" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3874" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3874" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3876"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3874" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3875" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3875" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3875" />
+      <feMerge
+         result="merge"
+         id="feMerge3876">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3875" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3876" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3876" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3878"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3876" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3877" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3877" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3877" />
+      <feMerge
+         result="merge"
+         id="feMerge3878">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3877" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3878" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3878" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3880"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3878" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3879" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3879" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3879" />
+      <feMerge
+         result="merge"
+         id="feMerge3880">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3879" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3880" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3880" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3882"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3880" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3881" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3881" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3881" />
+      <feMerge
+         result="merge"
+         id="feMerge3882">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3881" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3882" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3882" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3884"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3882" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3883" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3883" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3883" />
+      <feMerge
+         result="merge"
+         id="feMerge3884">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3883" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3884" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3884" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3886"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3884" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3885" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3885" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3885" />
+      <feMerge
+         result="merge"
+         id="feMerge3886">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3885" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3886" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3886" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3888"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3886" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3887" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3887" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3887" />
+      <feMerge
+         result="merge"
+         id="feMerge3888">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3887" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3888" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3888" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3890"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3888" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3889" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3889" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3889" />
+      <feMerge
+         result="merge"
+         id="feMerge3890">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3889" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3890" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3890" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3892"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3890" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3891" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3891" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3891" />
+      <feMerge
+         result="merge"
+         id="feMerge3892">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3891" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3892" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3892" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3894"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3892" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3893" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3893" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3893" />
+      <feMerge
+         result="merge"
+         id="feMerge3894">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3893" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3894" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3894" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3896"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3894" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3895" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3895" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3895" />
+      <feMerge
+         result="merge"
+         id="feMerge3896">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3895" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3896" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3896" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3898"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3896" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3897" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3897" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3897" />
+      <feMerge
+         result="merge"
+         id="feMerge3898">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3897" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3898" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3898" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3900"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3898" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3899" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3899" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3899" />
+      <feMerge
+         result="merge"
+         id="feMerge3900">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3899" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3900" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3900" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3902"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3900" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3901" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3901" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3901" />
+      <feMerge
+         result="merge"
+         id="feMerge3902">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3901" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3902" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3902" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3904"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3902" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3903" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3903" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3903" />
+      <feMerge
+         result="merge"
+         id="feMerge3904">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3903" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3904" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3904" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3906"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3904" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3905" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3905" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3905" />
+      <feMerge
+         result="merge"
+         id="feMerge3906">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3905" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3906" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3906" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3908"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3906" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3907" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3907" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3907" />
+      <feMerge
+         result="merge"
+         id="feMerge3908">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3907" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3908" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3908" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3910"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3908" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3909" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3909" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3909" />
+      <feMerge
+         result="merge"
+         id="feMerge3910">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3909" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3910" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3910" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3912"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3910" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3911" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3911" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3911" />
+      <feMerge
+         result="merge"
+         id="feMerge3912">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3911" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3912" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3912" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3914"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3912" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3913" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3913" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3913" />
+      <feMerge
+         result="merge"
+         id="feMerge3914">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3913" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3914" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3914" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3916"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3914" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3915" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3915" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3915" />
+      <feMerge
+         result="merge"
+         id="feMerge3916">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3915" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3916" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3916" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3918"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3916" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3917" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3917" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3917" />
+      <feMerge
+         result="merge"
+         id="feMerge3918">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3917" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3918" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3918" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3920"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3918" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3919" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3919" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3919" />
+      <feMerge
+         result="merge"
+         id="feMerge3920">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3919" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3920" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3920" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3922"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3920" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3921" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3921" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3921" />
+      <feMerge
+         result="merge"
+         id="feMerge3922">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3921" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3922" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3922" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3924"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3922" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3923" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3923" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3923" />
+      <feMerge
+         result="merge"
+         id="feMerge3924">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3923" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3924" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3924" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3926"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3924" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3925" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3925" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3925" />
+      <feMerge
+         result="merge"
+         id="feMerge3926">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3925" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3926" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3926" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Channel Painting"
+       id="filter3928"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix3926" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0.5 0.5 1 0 "
+         in="SourceGraphic"
+         result="colormatrix2"
+         id="feColorMatrix3927" />
+      <feFlood
+         flood-color="rgb(212,14,165)"
+         flood-opacity="0.988235"
+         result="flood"
+         id="feFlood3927" />
+      <feComposite
+         in2="colormatrix2"
+         operator="out"
+         result="composite1"
+         id="feComposite3927" />
+      <feMerge
+         result="merge"
+         id="feMerge3928">
+        <feMergeNode
+           in="colormatrix1"
+           id="feMergeNode3927" />
+        <feMergeNode
+           in="composite1"
+           id="feMergeNode3928" />
+      </feMerge>
+      <feComposite
+         in="merge"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite3928" />
+    </filter>
+  </defs>
+  <g
+     inkscape:label="Capa 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-100.80626,-122.76666)">
+    <path
+       d="m 3753.67,3692.01 c 10.12,0 19.23,-8.09 19.23,-19.21 0,-10.12 -8.1,-19.23 -19.23,-19.23 -11.12,0 -19.22,8.09 -19.22,19.23 1.02,11.12 9.11,19.21 19.22,19.21"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3928)"
+       id="path856"
+       inkscape:label="path856"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3280.25,3755.74 c 14.16,0 25.29,-11.13 25.29,-25.29 0,-14.16 -11.13,-25.29 -25.29,-25.29 -14.16,0 -25.28,11.13 -25.28,25.29 0,14.16 11.12,25.29 25.28,25.29"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3926)"
+       id="path858"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3644.42,3806.32 -72.83,-52.61 28.32,-86.99 -73.84,53.61 -72.84,-53.61 28.33,86.99 -73.85,52.61 h 91.04 l 27.32,85.99 28.32,-85.99 h 90.03"
+       style="fill:#ba8bc5;fill-opacity:0.39215687;fill-rule:nonzero;stroke:none;filter:url(#filter3922)"
+       id="path862"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3444.13,4160.38 81.94,-139.61 -43.5,-75.87 -126.45,215.48 h 88.01"
+       style="fill:#ba8bc5;fill-opacity:0.39215687;fill-rule:nonzero;stroke:none;filter:url(#filter3920)"
+       id="path864"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="M 3697.03,4160.38 3570.58,3944.9 c -24.28,0 -74.86,0 -89.02,0 5.06,9.12 120.38,205.36 126.45,215.48 h 89.02"
+       style="fill:#ba8bc5;fill-opacity:0.39179954;fill-rule:nonzero;stroke:none;filter:url(#filter3918)"
+       id="path866"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3772.9,3781.03 c 7.08,0 13.14,-6.07 13.14,-13.15 0,-7.08 -6.06,-13.15 -13.14,-13.15 -7.08,0 -13.15,6.07 -13.15,13.15 0,7.08 6.07,13.15 13.15,13.15"
+       style="fill:#ba8bc5;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3916)"
+       id="path868"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3760.76,4033.93 c 7.08,0 13.15,-6.07 13.15,-13.16 0,-7.08 -6.07,-13.14 -13.15,-13.14 -7.09,0 -13.15,6.06 -13.15,13.14 0,7.09 6.06,13.16 13.15,13.16"
+       style="fill:#ba8bc5;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3914)"
+       id="path870"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3646.45,3742.59 c 7.08,0 13.15,-6.06 13.15,-13.15 0,-7.08 -6.07,-13.15 -13.15,-13.15 -7.08,0 -13.15,6.07 -13.15,13.15 1.01,8.09 6.07,13.15 13.15,13.15"
+       style="fill:#ba8bc5;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3912)"
+       id="path872"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3609.02,3882.19 c 7.08,0 13.15,-6.06 13.15,-13.15 0,-7.08 -6.07,-13.15 -13.15,-13.15 -7.08,0 -13.15,6.07 -13.15,13.15 0,7.09 6.07,13.15 13.15,13.15"
+       style="fill:#ba8bc5;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3910)"
+       id="path874"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3533.15,3654.58 c 7.08,0 13.15,-6.06 13.15,-13.15 0,-7.08 -6.07,-13.15 -13.15,-13.15 -7.08,0 -13.15,7.08 -13.15,13.15 0,7.09 6.07,13.15 13.15,13.15"
+       style="fill:#ba8bc5;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3908)"
+       id="path876"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3520,4172.52 c 7.08,0 13.15,-6.07 13.15,-13.15 0,-7.08 -6.07,-13.16 -13.15,-13.16 -7.08,0 -13.15,6.08 -13.15,13.16 0,7.08 6.07,13.15 13.15,13.15"
+       style="fill:#ba8bc5;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3906)"
+       id="path878"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3444.13,3882.19 c 7.08,0 13.15,-6.06 13.15,-13.15 0,-7.08 -6.07,-13.15 -13.15,-13.15 -7.08,0 -13.15,6.07 -13.15,13.15 0,7.09 6.07,13.15 13.15,13.15"
+       style="fill:#ba8bc5;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3904)"
+       id="path880"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3406.7,3742.59 c 7.08,0 13.15,-6.06 13.15,-13.15 0,-7.08 -6.07,-13.15 -13.15,-13.15 -7.08,0 -13.15,6.07 -13.15,13.15 0,8.09 6.07,13.15 13.15,13.15"
+       style="fill:#ba8bc5;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3902)"
+       id="path882"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3342.97,3641.43 c 7.08,0 13.15,-6.07 13.15,-13.15 0,-7.08 -6.07,-13.15 -13.15,-13.15 -7.08,0 -13.15,6.07 -13.15,13.15 1.01,8.09 6.07,13.15 13.15,13.15"
+       style="fill:#ba8bc5;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3900)"
+       id="path884"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3305.54,3919.62 c 7.08,0 13.15,-6.07 13.15,-13.15 0,-7.08 -6.07,-13.15 -13.15,-13.15 -7.08,0 -13.15,6.07 -13.15,13.15 0,8.09 6.07,13.15 13.15,13.15"
+       style="fill:#ba8bc5;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3898)"
+       id="path886"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3280.25,4033.93 c 7.08,0 13.15,-6.07 13.15,-13.16 0,-7.08 -6.07,-13.14 -13.15,-13.14 -7.08,0 -13.15,7.08 -13.15,13.14 0,7.09 6.07,13.16 13.15,13.16"
+       style="fill:#ba8bc5;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3896)"
+       id="path888"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3526.07,3733.49 c 3.03,0 5.06,-1.02 7.08,-2.02 l 41.48,-30.35 -16.19,48.55 c -2.02,5.06 0,11.13 5.06,14.16 l 41.47,30.35 h -51.59 c -5.05,0 -10.11,3.04 -12.13,9.1 l -15.18,48.56 -16.19,-48.56 c -2.02,-5.05 -6.07,-9.1 -12.14,-9.1 h -51.59 l 41.48,-30.35 c 4.04,-3.03 6.07,-9.1 5.06,-14.16 l -15.18,-49.57 41.48,30.35 c 2.02,2.02 5.06,3.04 7.08,3.04 z m 73.84,-78.91 c -3.03,0 -5.06,1.02 -7.08,2.02 l -65.75,47.55 -65.75,-47.55 c -4.05,-3.03 -10.12,-3.03 -15.18,0 -4.04,3.04 -6.07,9.11 -5.06,14.16 l 25.3,76.89 -65.76,47.55 c -4.04,3.03 -6.07,9.1 -5.05,14.16 2.02,5.06 6.07,9.1 12.13,9.1 h 80.93 l 25.29,76.88 c 2.02,5.06 6.07,9.11 12.14,9.11 6.07,0 10.12,-3.04 12.14,-9.11 l 25.29,-76.88 h 80.92 c 5.06,0 10.12,-3.04 12.14,-9.1 2.02,-5.06 0,-11.13 -5.06,-14.16 l -65.75,-47.55 25.29,-76.89 c 2.03,-5.05 0,-11.12 -5.05,-14.16 -1.02,-1 -4.05,-2.02 -6.08,-2.02"
+       style="fill:#ba8bc5;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3894)"
+       id="path890"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3482.57,3932.77 c -4.04,0 -8.09,2.03 -11.12,6.07 L 3345,4154.31 c -2.03,4.04 -2.03,9.1 0,13.15 2.02,4.05 6.06,6.07 11.12,6.07 h 89.02 c 4.05,0 9.11,-2.02 11.13,-6.07 l 81.94,-139.6 c 4.05,-6.07 2.02,-14.17 -4.05,-17.19 -6.07,-4.06 -14.16,-2.03 -17.2,4.04 l -78.9,133.53 h -58.67 l 115.32,-196.25 c 3.03,-6.07 2.02,-14.17 -4.05,-17.19 -4.04,-1.02 -6.07,-2.03 -8.09,-2.03"
+       style="fill:#ba8bc5;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3890)"
+       id="path894"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.652055,270.52149)" />
+    <path
+       d="m 3570.58,3932.77 c -2.03,0 -4.05,1.01 -6.07,2.03 -6.07,4.04 -8.09,11.12 -4.04,17.19 l 115.31,196.25 h -58.67 l -124.42,-209.4 c -4.05,-6.07 -11.13,-8.1 -17.2,-4.04 -6.07,4.04 -8.09,11.12 -4.04,17.19 l 126.44,215.47 c 2.02,4.05 6.07,6.07 11.13,6.07 h 89.02 c 4.05,0 9.11,-2.02 11.13,-6.07 2.02,-4.05 2.02,-9.11 0,-13.15 l -127.46,-215.47 c -3.04,-4.04 -7.08,-6.07 -11.13,-6.07"
+       style="fill:#ba8bc5;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3888)"
+       id="path896"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.552839,270.52149)" />
+    <path
+       d="m 3722.31,4008.64 h -50.57 c -7.08,0 -13.16,6.07 -13.16,13.15 0,7.08 6.08,13.15 13.16,13.15 h 50.57 c 7.08,0 13.16,-6.07 13.16,-13.15 0,-7.08 -6.08,-13.15 -13.16,-13.15"
+       style="fill:#ba8bc5;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3884)"
+       id="path900"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3798.18,3970.2 h -89.01 c -7.08,0 -13.15,6.07 -13.15,13.15 0,7.08 6.07,13.15 13.15,13.15 h 89.01 c 7.08,0 13.16,-6.07 13.16,-13.15 0,-7.08 -6.08,-13.15 -13.16,-13.15"
+       style="fill:#ba8bc5;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3882)"
+       id="path902"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3368.26,4008.64 h -50.58 c -7.08,0 -13.15,6.07 -13.15,13.15 0,7.08 6.07,13.15 13.15,13.15 h 50.58 c 7.08,0 13.15,-6.07 13.15,-13.15 0,-7.08 -6.07,-13.15 -13.15,-13.15"
+       style="fill:#ba8bc5;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3880)"
+       id="path904"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3330.83,3970.2 h -89.02 c -7.08,0 -13.15,6.07 -13.15,13.15 0,7.08 6.07,13.15 13.15,13.15 h 89.02 c 7.09,0 13.15,-6.07 13.15,-13.15 -1.01,-7.08 -7.08,-13.15 -13.15,-13.15"
+       style="fill:#ba8bc5;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3878)"
+       id="path906"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3280.25,3742.59 c -7.08,0 -13.15,-6.06 -13.15,-13.15 0,-7.08 6.07,-13.15 13.15,-13.15 7.08,0 13.15,6.07 13.15,13.15 -1.01,8.09 -7.08,13.15 -13.15,13.15 z m 0,-50.58 c -21.24,0 -38.44,17.2 -38.44,38.44 0,21.24 17.2,38.44 38.44,38.44 21.25,0 37.43,-17.2 37.43,-38.44 0,-21.24 -17.2,-38.44 -37.43,-38.44"
+       style="fill:#ba8bc5;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3876)"
+       id="path908"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3753.67,3679.88 c -3.03,0 -6.06,-3.04 -6.06,-6.08 0,-3.04 3.03,-6.06 6.06,-6.06 3.04,0 6.08,3.02 6.08,6.06 1.01,3.04 -2.03,6.08 -6.08,6.08 z m 0,-38.45 c -17.19,0 -31.36,14.17 -31.36,31.37 0,17.19 14.17,31.35 31.36,31.35 17.2,0 31.37,-14.16 31.37,-31.35 1,-16.2 -14.17,-31.37 -31.37,-31.37"
+       style="fill:#ba8bc5;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3874)"
+       id="path910"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602447,270.52149)" />
+    <path
+       d="m 3526.07,3932.77 c -91.05,0 -164.89,-73.84 -164.89,-164.89 0,-91.04 73.84,-164.89 164.89,-164.89 91.04,0 164.89,73.85 164.89,164.89 0,91.05 -73.85,164.89 -164.89,164.89 z m 0,-354.06 c -104.19,0 -190.18,84.97 -190.18,190.18 0,105.2 84.97,190.18 190.18,190.18 105.21,0 190.18,-84.98 190.18,-190.18 0,-105.21 -84.97,-190.18 -190.18,-190.18"
+       style="fill:#ba8bc5;fill-opacity:1;fill-rule:nonzero;stroke:none;filter:url(#filter3892)"
+       id="path892"
+       transform="matrix(0.03527778,0,0,-0.03527778,-12.602446,270.52149)" />
+  </g>
+</svg>
